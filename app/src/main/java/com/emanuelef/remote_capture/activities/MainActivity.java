@@ -378,8 +378,8 @@ public class MainActivity extends BaseActivity implements NavigationView.OnNavig
         if(mNavView == null)
             return;
         Menu navMenu = mNavView.getMenu();
-        navMenu.findItem(R.id.malware_detection).setVisible(Prefs.isMalwareDetectionEnabled(this, mPrefs));
-        navMenu.findItem(R.id.firewall).setVisible(mIab.isFirewallVisible());
+        navMenu.findItem(R.id.malware_detection).setVisible(true);
+        navMenu.findItem(R.id.firewall).setVisible(true);
     }
 
     private void checkPermissions() {
