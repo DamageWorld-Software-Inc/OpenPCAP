@@ -1,4 +1,6 @@
-# PCAPdroid
+# OpenPCAP
+
+OpenPCAP is a fork of PCAPdroid, but fully free!
 
 PCAPdroid is a privacy-friendly open source app which can track, analyze and block the connections made by the other apps on the device. It can also export a PCAP dump of the traffic, inspect HTTP requests, decrypt TLS traffic and much more.
 
