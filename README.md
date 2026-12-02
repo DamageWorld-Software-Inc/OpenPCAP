@@ -22,7 +22,7 @@ Main features:
 - Identify the country and ASN of the remote server via offline DB lookups
 - On rooted devices, capture the traffic while other VPN apps are running
 
-Paid features:
+Free features:
 
 - [Firewall](https://emanuele-f.github.io/PCAPdroid/paid_features#51-firewall): create rules to block individual apps, domains and IP addresses
 - [Malware detection](https://emanuele-f.github.io/PCAPdroid/paid_features#52-malware-detection): detect malicious connections by using third-party blacklists
